@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Classes - Your Gym Name</title>
+    <link rel="stylesheet" href="personal.css">
+</head>
+<body>
+
+    <span onclick="nav()" class="tum" id="tum">&#9776;</span>
+    <nav class="nav" id="openbtn">
+        <span onclick="closenav()" id="closenav">&times;</span>
+        <a href="index.html">Gym</a>
+        <a href="training.html">Training</a>
+        <a href="price.html">Price</a>
+        <a href="branch.html">Branch</a>
+        <a href="prouct.html">Product</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+    <header>
+        <h1>Group Classes</h1>
+    </header>
+
+    <section class="container">
+        <h2>Our Classes</h2>
+
+        <div class="class-card">
+            <h3>Yoga Flow</h3>
+            <p>A dynamic yoga class that improves flexibility and strength.</p>
+            <div class="schedule">
+                <table>
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                    </tr>
+                    <tr>
+                        <td>Monday, Wednesday</td>
+                        <td>6:00 PM - 7:00 PM</td>
+                    </tr>
+                </table>
+            </div>
+            <button onclick="openForm('Yoga Flow')">Book Now</button>
+        </div>
+
+        <div class="class-card">
+            <h3>HIIT Training</h3>
+            <p>High-intensity interval training for a full-body workout.</p>
+            <div class="schedule">
+                <table>
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                    </tr>
+                    <tr>
+                        <td>Tuesday, Thursday</td>
+                        <td>7:00 PM - 8:00 PM</td>
+                    </tr>
+                </table>
+            </div>
+            <button onclick="openForm('HIIT Training')">Book Now</button>
+        </div>
+
+        <div class="class-card">
+            <h3>Zumba</h3>
+            <p>Fun and energetic dance fitness class.</p>
+            <div class="schedule">
+                <table>
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                    </tr>
+                    <tr>
+                        <td>Friday, Saturday</td>
+                        <td>9:00 AM - 10:00 AM</td>
+                    </tr>
+                </table>
+            </div>
+            <button onclick="openForm('Zumba')">Book Now</button>
+        </div>
+
+        <div class="form-popup" id="myForm">
+            <form action="#" class="form-container">
+                <h1>Book Your Class</h1>
+              <p> Classes : <span id="trainerName"></span> </p>
+
+                <label for="name"><b>Name</b></label>
+                <input type="text" placeholder="Enter Name" name="name" required>
+
+                <label for="email"><b>Email</b></label>
+                <input type="email" placeholder="Enter Email" name="email" required>
+
+                <label for="message"><b>Message</b></label>
+                <textarea placeholder="Enter your message" name="message"></textarea>
+
+                <button type="submit" class="btn">Submit</button>
+                <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="introy">
+         
+            <div class="intro">
+                <div>
+                    <p>
+                    <h3>Who We Are</h3>
+                    We are Student of BCA(Sunstone) <br> 2nd sem
+                    We try to make a<br> dummy Gym site
+                    for project.</p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Products</h3>
+                Dumbbells <br>
+                Leg press<br>
+                Elliptical Trainer <br>
+                MuscleFuel<br>
+                PeakBlend<br>
+                Treadmill<br>
+               
+              
+                    
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Services</h3>
+                    Membership & Plans, <br>
+                    Class Schedules & Booking, <br> Personal Training & Coaching, <br>
+                 Nutrition & Supplements, <br>
+                    Progress Tracking & Member <br> Dashboard,
+                    Online Store & Merchandise, <br>
+                    
+                     
+                </div>
+    
+                    
+                <div>
+                    <p>
+                    <h3>Our Passion</h3>
+                    Curated product selection <br>
+                    Customer service excellence<br>
+                    Community building <br>
+                    Sustainability focus
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Media Center</h3>
+                    MY SITE in the News <br>
+                    Video Gallery <br>
+                    SOCIAL MEDIA
+                    </p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div style="display: flex;">
+
+            <p> © 2025 MY SITE. All rights reserved</p>
+        </div>
+    </footer>
+   <script src="test.js"></script>
+</body>
+</html>

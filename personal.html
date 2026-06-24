@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Training - Your Gym Name</title>
+   <link rel="stylesheet" href="personal.css">
+<body>
+
+    
+    <span onclick="nav()" class="tum" id="tum">&#9776;</span>
+    <nav class="nav" id="openbtn">
+        <span onclick="closenav()" id="closenav">&times;</span>
+        <a href="index.html">Gym</a>
+        <a href="training.html">Training</a>
+        <a href="price.html">Price</a>
+        <a href="branch.html">Branch</a>
+        <a href="prouct.html">Product</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+    <header>
+        <h1>Personal Training</h1>
+    </header>
+
+    <section class="container">
+        <h2>Our Expert Trainers</h2>
+
+        <div class="trainer">
+            <img src="https://nationalpti.org/wp-content/uploads/2014/02/Personal-Trainer.jpg" alt="Trainer 1">
+            <div class="trainer-info">
+                <h3>Yash singh</h3>
+                <p>Specialization: Strength Training, Weight Loss</p>
+                <p>Experience: 5+ years</p>
+                <button onclick="openForm('Yash singh')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="trainer">
+            <img src="https://media.istockphoto.com/id/675179390/photo/muscular-trainer-writing-on-clipboard.jpg?s=612x612&w=0&k=20&c=9NKx1AwVMpPY0YBlk5H-hxx2vJSCu1Wc78BKRM9wFq0=" alt="Trainer 2">
+            <div class="trainer-info">
+                <h3>Mohit kumar</h3>
+                <p>Specialization: Yoga, Flexibility, Rehabilitation</p>
+                <p>Experience: 7+ years</p>
+                <button onclick="openForm('mohit kumar')">Book Now</button>
+            </div>
+        </div>
+        <div class="trainer">
+            <img src="https://t3.ftcdn.net/jpg/05/62/09/28/360_F_562092860_mWJBNRqTg4rarfoJaSdkaLlfy1dkrP33.jpg" alt="Trainer 3">
+            <div class="trainer-info">
+                <h3>Ishika</h3>
+                <p>Specialization: Bodybuilding, Nutrition</p>
+                <p>Experience: 10+ years</p>
+                <button onclick="openForm('Ishika')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="form-popup" id="myForm">
+            <form action="#" class="form-container">
+                <h1>Book Your Session</h1>
+                <p> Trainer : <span id="trainerName"></span> </p>
+
+                <label for="name"><b>Name</b></label>
+                <input type="text" placeholder="Enter Name" name="name" required>
+
+                <label for="email"><b>Email</b></label>
+                <input type="email" placeholder="Enter Email" name="email" required>
+
+                <label for="message"><b>Message</b></label>
+                <textarea placeholder="Enter your message" name="message"></textarea>
+
+                <button type="submit" class="btn">Submit</button>
+                <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+            </form>
+        </div>
+
+    </section>
+
+    
+    <footer>
+        <div class="introy">
+         
+            <div class="intro">
+                <div>
+                    <p>
+                    <h3>Who We Are</h3>
+                    We are Student of BCA(Sunstone) <br> 2nd sem
+                    We try to make a<br> dummy Gym site
+                    for project.</p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Products</h3>
+                Dumbbells <br>
+                Leg press<br>
+                Elliptical Trainer <br>
+                MuscleFuel<br>
+                PeakBlend<br>
+                Treadmill<br>
+               
+              
+                    
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Services</h3>
+                    Membership & Plans, <br>
+                    Class Schedules & Booking, <br> Personal Training & Coaching, <br>
+                 Nutrition & Supplements, <br>
+                    Progress Tracking & Member <br> Dashboard,
+                    Online Store & Merchandise, <br>
+                    
+                     
+                </div>
+    
+                    
+                <div>
+                    <p>
+                    <h3>Our Passion</h3>
+                    Curated product selection <br>
+                    Customer service excellence<br>
+                    Community building <br>
+                    Sustainability focus
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Media Center</h3>
+                    MY SITE in the News <br>
+                    Video Gallery <br>
+                    SOCIAL MEDIA
+                    </p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div style="display: flex;">
+
+            <p> © 2025 MY SITE. All rights reserved</p>
+        </div>
+    </footer>
+<script src="test.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

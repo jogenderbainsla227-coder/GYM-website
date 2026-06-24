@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym</title>
+    <link rel="stylesheet" href="price.css">
+</head>
+
+<body>
+    <span onclick="nav()" class="tum" id="tum">&#9776;</span>
+    <nav class="nav" id="openbtn">
+        <span onclick="closenav()" id="closenav">&times;</span>
+        <a href="index.html">Gym</a>
+        <a href="training.html">Training</a>
+        <a href="price.html">Price</a>
+        <a href="branch.html">Branch</a>
+        <a href="prouct.html">Product</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+
+
+    <h1>  Pricing </h1>
+
+
+    <div class="bigdiv">
+        <div class="plan">
+            <h3>3 Months</h3>
+            <p class="price">₹2,999</p>
+            <ul >
+                <li>Unlimited Gym Access</li>
+                <li>Group Classes</li>
+                <li>Free Diet Plan</li>
+            </ul>
+
+            <button onclick="openModal('3 Month Plan')">Know More</button>
+           
+        </div>
+        <div class="plan">
+            <h3>6 Months</h3>
+            <p class="price">₹5,499</p>
+            <ul >
+                <li>Unlimited Gym Access</li>
+                <li>Group Classes</li>
+                <li>Free Diet Plan</li>
+                <li>1 Free Personal Training Session</li>
+                <li>Fitness Assessment</li>
+            </ul>
+            <button onclick="openModal('6 Month Plan')">Know More</button>
+        </div>
+
+        <div class="plan">
+            <h3>12 Months</h3>
+            <p class="price">₹9,999</p>
+            <ul >
+                <li>Unlimited Gym Access</li>
+                <li>Group Classes</li>
+                <li>Free Diet Plan</li>
+                <li>2 Free PT Sessions</li>
+                
+            </ul>
+            <button onclick="openModal('12 Month Plan')">Know More</button>
+        </div>
+
+    </div>
+
+    
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+    <div class="offer">
+        <span>Limited Time Offer:</span> Join for 12 months and get 1 month extra FREE + our Gym T-shirt FREE
+    </div>
+
+
+  
+    <footer>
+        <div class="introy">
+         
+            <div class="intro">
+                <div>
+                    <p>
+                    <h3>Who We Are</h3>
+                    We are Student of BCA(Sunstone) <br> 2nd sem
+                    We try to make a<br> dummy Gym site
+                    for project.</p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Products</h3>
+                Dumbbells <br>
+                Leg press<br>
+                Elliptical Trainer <br>
+                MuscleFuel<br>
+                PeakBlend<br>
+                Treadmill<br>
+               
+              
+                    
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Services</h3>
+                    Membership & Plans, <br>
+                    Class Schedules & Booking, <br> Personal Training & Coaching, <br>
+                 Nutrition & Supplements, <br>
+                    Progress Tracking & Member <br> Dashboard,
+                    Online Store & Merchandise, <br>
+                    
+                     
+                </div>
+    
+                    
+                <div>
+                    <p>
+                    <h3>Our Passion</h3>
+                    Curated product selection <br>
+                    Customer service excellence<br>
+                    Community building <br>
+                    Sustainability focus
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Media Center</h3>
+                    MY SITE in the News <br>
+                    Video Gallery <br>
+                    SOCIAL MEDIA
+                    </p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div style="display: flex;">
+
+            <p> © 2025 MY SITE. All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="test.js">
+        
+    </script>
+</body>
+
+</html>

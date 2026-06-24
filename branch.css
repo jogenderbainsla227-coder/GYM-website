@@ -1,0 +1,178 @@
+body {
+    background-color: #dfdada;
+  }
+h1 {
+    background-color: #f5f4f4;
+    color: brown;
+    padding: 20px;
+    text-align: center;
+    margin: 20px;
+    font-style: italic;
+    text-decoration: underline;
+  }
+  .branch {
+    background:white;
+    margin: 20px 300px;
+    padding: 20px 300px;
+    width: 300px;
+     font-size: larger;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.8);
+  }
+  .branch:hover{
+   scale: 1.05;
+  }
+  .branch img {
+    width: 300px;
+    max-height:300px;
+    border-radius: 10px;
+  }
+  h2 {
+    color: #333;
+  }
+  .info {
+    margin-top: 10px;
+  }
+  span{
+    font-weight: 1000;
+  }
+
+  .nav {
+    padding: 20px;
+    margin-left: 15px;
+    display: flex;
+
+
+}
+
+.nav a {
+    text-decoration: none;
+    color: black;
+    margin: auto;
+    font-weight: bold;
+    font-size: larger;
+}
+
+
+#closenav {
+    
+    display: none;
+
+}
+
+.tum {
+    display: none;   
+}
+
+
+.intro{
+  display: flex;
+
+  padding:  20px;
+  
+}
+.introy{
+  display: flex;
+  background-color: rgb(255, 253, 253);
+  padding: 20px;
+}
+.intro div{
+  margin-left: 80px;
+}
+.intra{
+  width: 200px;
+}
+
+.intra img{
+ margin: 20px;
+}
+.foot{
+display: flex;
+margin-left: 55%;
+}
+.foot a{
+  margin-left: 20px;
+  margin-top: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+@media(max-width:600px) {
+
+  
+    .nav {
+        background-color: black;
+        display:block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        padding: 0px;
+        margin-left: 0px;
+        width: 0px;
+        height: 100%;
+        overflow-x: hidden;
+        z-index: 5;
+       transition: linear 0.5s;
+
+    }
+   
+    .nav a {
+        text-decoration: none;
+        color: #ccc;
+        margin-top: 30px;
+        font-size: xx-large;
+    }
+
+   
+
+    #closenav{
+
+        color: #f1f1f1;
+        zoom: 300%;
+        cursor: pointer;
+       }
+
+       .tum{
+        zoom: 200%;
+        position: fixed;
+        left:2%;
+        top: 0.5%;
+        display:block;
+        z-index: 5;
+        cursor: pointer;
+       
+  }
+    .intro{
+        display: block;
+        
+    
+    }
+    .introy{
+        display: block;
+       
+    }
+    
+    .foot{
+      display: block;
+      
+    }
+
+    
+  .branch img {
+    width: 300px;
+    max-height:300px;
+    border-radius: 10px;
+  }
+  .branch {
+    background:white;
+    margin: 2vh auto;
+    padding: 20px 10px;
+    width: 300px;
+     font-size: larger;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.8);
+  }
+
+     
+    }
+  

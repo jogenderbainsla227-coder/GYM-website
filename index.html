@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Gym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <span onclick="nav()" class="tum" id="tum">&#9776;</span>
+    <nav class="nav" id="openbtn">
+        <span onclick="closenav()" id="closenav">&times;</span>
+        <a href="index.html">Gym</a>
+        <a href="training.html">Training</a>
+        <a href="price.html">Price</a>
+        <a href="branch.html">Branch</a>
+        <a href="prouct.html">Product</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+       
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Transform Your Body and Mind</h2>
+                <p>Achieve your fitness goals with our expert trainers and diverse classes.</p>
+                <button id="joinNow" onclick="document.getElementById('id1').style.display = 'block'" style="width: auto;">Join Now</button>
+            </div>
+            <div class="hero-slider">
+                <img src="img/img1.jpg" alt="Gym Equipment">
+                <img src="https://t4.ftcdn.net/jpg/04/23/87/53/360_F_423875308_S4w1IW5aReFvYzMGt4bj98GgvEmVKHnd.jpg" alt="Gym Interior">
+
+                <img src="https://images.pexels.com/photos/1229356/pexels-photo-1229356.jpeg?cs=srgb&dl=pexels-anush-1229356.jpg&fm=jpg" alt="Group Training">
+            </div>
+        </section>
+
+        <section class="services">
+            <h1>Our Services:-</h1>
+            <a href="personal.html">
+            <div class="service" id="pt1">
+                <img src="https://gmmifi.com/coursepics/level4.jpg" alt="Personal Training">
+                <h3>Personal Training</h3>
+                <p>Customized training programs tailored to your specific needs.</p>
+            </div>
+        </a>
+            <a href="Group.html">
+            <div class="service" id="pt2">
+                <img src="https://static.wixstatic.com/media/9b4c86_80cd61046cb24e6485e68a2935780022~mv2.jpg/v1/fill/w_480,h_260,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/9b4c86_80cd61046cb24e6485e68a2935780022~mv2.jpgg" alt="Group Classes">
+                <h3>Group Classes</h3>
+                <p>Enjoy a variety of fitness classes with expert instructors.</p>
+            </div>
+        </a>
+
+            <a href="nutriton.html" id="pt3">
+            <div class="service">
+                <img src="https://media.istockphoto.com/id/1408025887/photo/diet-and-healthy-life-loss-weight-exercise-concept-fresh-vegetable-salad-with-weight-scale.jpg?s=612x612&w=0&k=20&c=MYKrZj8Q3dd1VuaSSzYSLntpJ6u8LIRilWfwDdhaNa0=" alt="Nutrition Counseling">
+                <h3>Nutrition Counseling</h3>
+                <p>Get personalized nutrition advice to support your fitness journey.</p>
+            
+            </div>
+        </a>
+        </section>
+
+        <section class="testimonials">
+            <h2>What Our Members Say</h2>
+            <div class="testimonial">
+                <p>"This gym helped me achieve my fitness goals faster than I ever thought possible!"</p>
+                <p>- Sara </p>
+            </div>
+            <div class="testimonial">
+                <p>"The trainers are amazing and the atmosphere is so motivating!"</p>
+                <p>- Kartik.</p>
+            </div>
+        </section>
+    </main>
+
+   
+
+    <form action="#"id="id1" class="modal" method="post">
+            
+
+        <div class="container101">
+            <span onclick="document.getElementById('id1').style.display = 'none'" class="close" title="Close Modal">
+                &times;
+            </span>
+            <h1>Sign up</h1>
+            <label for="uname"><b> Name  :</b></label>
+            <input type="text" placeholder="Enter your name" name="uname" required>
+            <br><br>
+
+            <label for="psw"><b> Enter Email :</b></label>
+            <input type="email" placeholder="Enter your email" name="psw" required>
+
+            <br><br>
+            <label for="mob"><b> Enter mobile :</b></label>
+
+            <input type="text" placeholder="Enter your mobile no." name="mob" id="rid" required>
+<br><br>
+
+            <button type="submit"  id="submit">join</button>
+           
+        </div>
+
+
+    </form>
+
+    <footer>
+        <div class="introy">
+         
+            <div class="intro">
+                <div>
+                    <p>
+                    <h3>Who We Are</h3>
+                    We are Student of BCA(Sunstone) <br> 2nd sem
+                    We try to make a<br> dummy Gym site
+                    for project.</p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Products</h3>
+                Dumbbells <br>
+                Leg press<br>
+                Elliptical Trainer <br>
+                MuscleFuel<br>
+                PeakBlend<br>
+                Treadmill<br>
+               
+              
+                    
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Services</h3>
+                    Membership & Plans, <br>
+                    Class Schedules & Booking, <br> Personal Training & Coaching, <br>
+                 Nutrition & Supplements, <br>
+                    Progress Tracking & Member <br> Dashboard,
+                    Online Store & Merchandise, <br>
+                    
+                     
+                </div>
+    
+                    
+                <div>
+                    <p>
+                    <h3>Our Passion</h3>
+                    Curated product selection <br>
+                    Customer service excellence<br>
+                    Community building <br>
+                    Sustainability focus
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Media Center</h3>
+                    MY SITE in the News <br>
+                    Video Gallery <br>
+                    SOCIAL MEDIA
+                    </p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div style="display: flex;">
+
+            <p> © 2025 MY SITE. All rights reserved</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

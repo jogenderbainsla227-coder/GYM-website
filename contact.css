@@ -1,0 +1,189 @@
+body{
+    background: rgb(244, 241, 241);
+}
+::selection{
+    background-color: transparent;
+    color: red;
+}
+
+
+.reach{
+    color: rgb(157, 157, 158);
+    font-size: larger;
+    font-weight: 600;
+}
+.contact{
+    width: 60%;
+    margin: 50px 15%;
+    font-size: x-large;
+    font-family: sans-serif;
+}
+a{
+    text-decoration: none;
+}
+main h3{
+    font-size:xx-large;
+    margin-left: 15%;
+}
+.bhai{
+
+    margin-left: 20%;
+    margin-right: 30%;
+    border-radius: 10px;
+    margin-bottom: 2%;
+
+    width: 700px;
+    height: 350px;
+    background: radial-gradient(white, rgb(147, 146, 146));
+}
+.bhai1{
+    margin-left: 10px;
+    width: 300px;
+    height: 100px;
+  
+}
+.bhai2{
+    width: 115px;
+    height: 35px;
+    margin-bottom: 5px;
+    border-radius: 2px;
+}
+
+.nav {
+    
+    padding: 20px;
+    margin-left: 15px;
+    display: flex;
+    background-color: #ccc;
+
+
+}
+button{
+    background-color: rgb(224, 228, 227);
+}
+
+.nav a {
+    text-decoration: none;
+    color: #1a1515;
+    margin: auto;
+    font-size: larger;
+}
+
+
+#closenav {
+    
+    display: none;
+
+}
+
+.tum {
+    display: none;   
+}
+
+.intro{
+    display: flex;
+
+    padding:  20px;
+    
+}
+.introy{
+    display: flex;
+    background-color: rgb(255, 253, 253);
+    padding: 20px;
+}
+.intro div{
+    margin-left: 80px;
+}
+.intra{
+    width: 200px;
+}
+
+.intra img{
+   margin: 20px;
+}
+.foot{
+  display: flex;
+  margin-left: 55%;
+}
+ .foot a{
+    margin-left: 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: black;
+ }
+
+ 
+
+@media(max-width:600px) {
+
+  
+    .nav {
+        background-color: black;
+        display:block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        padding: 0px;
+        margin-left: 0px;
+        width: 0px;
+        height: 100%;
+        overflow-x: hidden;
+        z-index: 5;
+       transition: linear 0.5s;
+
+    }
+   
+    .nav a {
+        text-decoration: none;
+        color: #ccc;
+        margin-top: 30px;
+        font-size: xx-large;
+    }
+
+    #closenav{
+
+        color: #f1f1f1;
+        zoom: 300%;
+        cursor: pointer;
+       }
+
+       .tum{
+        zoom: 200%;
+        position: fixed;
+        left:2%;
+        top: 0.5%;
+        display:block;
+        z-index: 5;
+        cursor: pointer;
+       
+  }
+ 
+  
+  .intro{
+    display: block;
+    
+
+}
+textarea{
+    width: 70%;
+}
+.bhai{
+    margin-top: 50px;
+    width:80%;
+    height: 350px;
+    margin-left: 45px;
+}
+.introy{
+    display: block;
+   
+}
+
+.foot{
+  display: block;
+  
+}
+ 
+}
+
+
+

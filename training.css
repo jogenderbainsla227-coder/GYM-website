@@ -1,0 +1,261 @@
+body {
+
+  background: radial-gradient(rgb(69, 69, 67), white);
+}
+
+h1 {
+  background-color: #f5f4f4;
+  margin: 20px;
+  color: brown;
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  text-decoration: underline;
+}
+
+a {
+  text-decoration: none;
+}
+
+.badidiv {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px 10px;
+  margin-left: 15%;
+}
+
+.program {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.8);
+  margin: 15px;
+  padding: 20px;
+  width: 300px;
+  margin-left: 10%;
+}
+
+.program:hover {
+  scale: 1.05;
+}
+
+.program img {
+  width: 100%;
+  height: 180px;
+
+  border-radius: 10px;
+}
+
+.program h3 {
+  color: #333;
+  margin-top: 10px;
+}
+
+.program ul {
+  padding-left: 20px;
+  color: #555;
+}
+
+.chotidiv {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px 10px;
+  margin-left: 15%;
+}
+
+.program1 {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.8);
+  margin: 15px;
+  padding: 20px;
+  width: 300px;
+  margin-left: 10%;
+}
+
+.program1:hover {
+  scale: 1.05;
+}
+
+.program1 img {
+  width: 100%;
+  height: 180px;
+
+  border-radius: 10px;
+}
+
+.program1 h3 {
+  color: #333;
+  margin-top: 10px;
+}
+
+.program1 ul {
+  padding-left: 20px;
+  color: #555;
+}
+
+.nav {
+  padding: 20px;
+  margin-left: 15px;
+  display: flex;
+
+
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  margin: auto;
+  font-size: large;
+  font-weight: bolder;
+}
+
+#closenav {
+
+  display: none;
+
+}
+
+.tum {
+  display: none;
+}
+
+.intro {
+  display: flex;
+
+  padding: 20px;
+
+}
+
+.introy {
+  display: flex;
+  background-color: rgb(255, 253, 253);
+  padding: 20px;
+}
+
+.intro div {
+  margin-left: 80px;
+}
+
+.intra {
+  width: 200px;
+}
+
+.intra img {
+  margin: 20px;
+}
+
+.foot {
+  display: flex;
+  margin-left: 55%;
+}
+
+.foot a {
+  margin-left: 20px;
+  margin-top: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+@media(max-width:600px) {
+
+
+  .nav {
+    background-color: black;
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 0px;
+    margin-left: 0px;
+    width: 0px;
+    height: 100%;
+    overflow-x: hidden;
+    z-index: 5;
+    transition: linear 0.5s;
+
+  }
+
+  .nav a {
+    text-decoration: none;
+    color: #ccc;
+    margin-top: 30px;
+    font-size: xx-large;
+  }
+
+
+  #closenav {
+
+    color: #f1f1f1;
+    zoom: 300%;
+    cursor: pointer;
+  }
+
+  .tum {
+    zoom: 200%;
+    position: fixed;
+    left: 2%;
+    top: 0.5%;
+    display: block;
+    z-index: 5;
+    cursor: pointer;
+    background-color: black;
+    color: #f1f1f1;
+
+  }
+
+  .intro {
+    display: block;
+
+
+  }
+
+  .introy {
+    display: block;
+
+  }
+
+  .foot {
+    display: block;
+
+  }
+
+
+  .badidiv {
+    display: block;
+    margin-left: 3vw;
+    padding: 0px 1vw;
+    padding-top: 2vh;
+
+  }
+
+  .program {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.8);
+    margin: 3vw;
+    padding: 20px;
+  width: 70vw;
+  height: 50vh;
+
+  }
+
+  .program1 {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.8);
+    margin: 3vw;
+    padding: 20px;
+    width: 70vw;
+    height: 50vh;
+
+  }
+
+  .chotidiv {
+    display: block;
+    margin-left: 3vw;
+    padding: 0px 1vw;
+    padding-top: 2vh;
+
+  }
+
+}

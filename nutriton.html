@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Counseling - Your Gym Name</title>
+  <link rel="stylesheet" href="personal.css">
+        
+
+    
+</head>
+<body>
+
+    
+    <span onclick="nav()" class="tum" id="tum">&#9776;</span>
+    <nav class="nav" id="openbtn">
+        <span onclick="closenav()" id="closenav">&times;</span>
+        <a href="index.html">Gym</a>
+        <a href="training.html">Training</a>
+        <a href="price.html">Price</a>
+        <a href="branch.html">Branch</a>
+        <a href="prouct.html">Product</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+    <header>
+        <h1>Nutrition Counseling</h1>
+    </header>
+
+    <section class="container">
+        <h2>Our Nutrition Counselors</h2>
+
+        <div class="counselor">
+            <img src="https://opstudiohk.com/wp-content/uploads/2016/09/iStock_32812492_MEDIUM.jpg" alt="Nutritionist 1">
+            <div class="counselor-info">
+                <h3>Dr. Jogendra</h3>
+                <p>Specialization: Weight Management, Dietary Planning</p>
+                <p>Experience: 8+ years</p>
+                <button onclick="openForm('Dr. Jogendra')">Book Appointment</button>
+            </div>
+        </div>
+
+        <div class="counselor">
+            <img src="https://www.philaymca.org/sites/default/files/styles/media_full/public/2024-07/nutrition_counseling_body_1.jpg.webp?itok=3CsujieV" alt="Nutritionist 2">
+            <div class="counselor-info">
+                <h3>Dr. Rani</h3>
+                <p>Specialization: Sports Nutrition, Meal Prep</p>
+                <p>Experience: 6+ years</p>
+                <button onclick="openForm('Dr. Rani')">Book Appointment</button>
+            </div>
+        </div>
+        <div class="counselor">
+            <img src="https://www.shutterstock.com/image-photo/shot-athletic-woman-eating-healthy-260nw-2320266773.jpg" alt="Nutritionist 3">
+            <div class="counselor-info">
+                <h3>Radhika</h3>
+                <p>Specialization: Digestive Health, Food Allergies</p>
+                <p>Experience: 12+ years</p>
+                <button onclick="openForm('Radhika')">Book Appointment</button>
+            </div>
+        </div>
+
+        <div class="form-popup" id="myForm">
+            <form action="#" class="form-container">
+                <h1>Book Your Appointment</h1>
+                <p> Counselor:  <span id="trainerName"></span> </p>
+
+                <label for="name"><b>Name</b></label>
+                <input type="text" placeholder="Enter Name" name="name" required>
+
+                <label for="email"><b>Email</b></label>
+                <input type="email" placeholder="Enter Email" name="email" required>
+
+                <label for="message"><b>Message</b></label>
+                <textarea placeholder="Enter your message" name="message"></textarea>
+
+                <button type="submit" class="btn">Submit</button>
+                <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="introy">
+         
+            <div class="intro">
+                <div>
+                    <p>
+                    <h3>Who We Are</h3>
+                    We are Student of BCA(Sunstone) <br> 2nd sem
+                    We try to make a<br> dummy Gym site
+                    for project.</p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Products</h3>
+                Dumbbells <br>
+                Leg press<br>
+                Elliptical Trainer <br>
+                MuscleFuel<br>
+                PeakBlend<br>
+                Treadmill<br>
+               
+              
+                    
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Services</h3>
+                    Membership & Plans, <br>
+                    Class Schedules & Booking, <br> Personal Training & Coaching, <br>
+                 Nutrition & Supplements, <br>
+                    Progress Tracking & Member <br> Dashboard,
+                    Online Store & Merchandise, <br>
+                    
+                     
+                </div>
+    
+                    
+                <div>
+                    <p>
+                    <h3>Our Passion</h3>
+                    Curated product selection <br>
+                    Customer service excellence<br>
+                    Community building <br>
+                    Sustainability focus
+                    </p>
+                </div>
+                <div>
+                    <p>
+                    <h3>Media Center</h3>
+                    MY SITE in the News <br>
+                    Video Gallery <br>
+                    SOCIAL MEDIA
+                    </p>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div style="display: flex;">
+
+            <p> © 2025 MY SITE. All rights reserved</p>
+        </div>
+    </footer>
+   <script src="test.js"></script>
+    </script>
+</body>
+</html>

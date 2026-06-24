@@ -1,0 +1,231 @@
+.nav {
+  padding: 20px;
+  margin-left: 15px;
+  display: flex;
+
+
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  margin: auto;
+  font-size: large;
+  font-weight: bolder;
+}
+
+#closenav {
+
+  display: none;
+
+}
+
+span {
+  font-weight: 1000;
+}
+
+h1 {
+  background-color: #f5f4f4;
+  color: brown;
+  padding: 20px;
+  text-align: center;
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.bigdiv {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+  margin-left: 200px;
+}
+
+.plan {
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 10px 10px 10px rgba(0,0,0,0.8);
+  width: 300px;
+}
+.plan:hover{
+  scale: 1.05;
+ }
+.plan h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.price {
+  font-size: 24px;
+  color: #ec1414;
+}
+
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+}
+
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.offer {
+  background-color: #f57d06;
+  color: white;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.tum {
+  display: none;
+}
+
+.intro{
+  display: flex;
+
+  padding:  20px;
+  
+}
+.introy{
+  display: flex;
+  background-color: rgb(205, 197, 197);
+  padding: 20px;
+}
+.intro div{
+  margin-left: 80px;
+}
+.intra{
+  width: 200px;
+}
+
+.intra img{
+ margin: 20px;
+}
+.foot{
+display: flex;
+margin-left: 55%;
+}
+.foot a{
+  margin-left: 20px;
+  margin-top: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+@media(max-width:600px) {
+
+
+  .nav {
+    background-color: black;
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 0px;
+    margin-left: 0px;
+    width: 0px;
+    height: 100%;
+    overflow-x: hidden;
+    z-index: 5;
+    transition: linear 0.5s;
+
+  }
+
+  .nav a {
+    text-decoration: none;
+    color: #ccc;
+    margin-top: 30px;
+    font-size: xx-large;
+  }
+
+  .heroimage img {
+    height: 600px;
+    width: 450px;
+
+
+  }
+
+  #closenav {
+
+    color: #f1f1f1;
+    zoom: 300%;
+    cursor: pointer;
+  }
+
+  .tum {
+    zoom: 200%;
+    position: fixed;
+    left: 2%;
+    top: 0.5%;
+    display: block;
+    z-index: 5;
+    cursor: pointer;
+
+  }
+
+  .intro {
+    display: block;
+
+
+  }
+
+  .introy {
+    display: block;
+
+  }
+
+  .foot {
+    display: block;
+
+  }
+  .bigdiv {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    margin-left: 30px;
+  }
+  
+  .plan {
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 10px;
+   
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.8);
+    width: 300px;
+  }
+
+}

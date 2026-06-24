@@ -1,0 +1,320 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.nav {
+
+    padding: 20px;
+    margin-left: 15px;
+    display: flex;
+
+
+}
+
+
+
+
+#closenav {
+    
+    display: none;
+
+}
+
+.tum {
+    display: none;   
+}
+
+.nav a {
+    text-decoration: none;
+    color: black;
+    margin: auto;
+    font-size: large;
+    font-weight: bolder;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 3px 0;
+}
+
+section {
+    padding: 32px 0;
+}
+
+.trainer {
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: white;
+    display: flex;
+    align-items: center;
+}
+
+.trainer img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 16px;
+    object-fit: cover;
+}
+
+.trainer-info {
+    flex: 1;
+}
+
+.trainer-info h3 {
+    margin-top: 0;
+}
+
+.trainer-info button {
+    background: #e91e63;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.counselor {
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: white;
+    display: flex;
+    align-items: center;
+}
+
+.counselor img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-right: 16px;
+    object-fit: cover;
+}
+
+.counselor-info {
+    flex: 1;
+}
+
+.counselor-info h3 {
+    margin-top: 0;
+}
+
+.counselor-info button {
+    background: #e91e63;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.class-card {
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: white;
+}
+
+.class-card h3 {
+    margin-top: 0;
+}
+
+.class-card button {
+    background: #e91e63;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.yoga-class {
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: white;
+}
+
+.yoga-class h3 {
+    margin-top: 0;
+}
+
+.yoga-class button {
+    background: #e91e63;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.schedule {
+    margin-top: 16px;
+}
+
+ table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+ th,  td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+ th {
+    background-color: #f2f2f2;
+}
+.form-popup {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    right: 15px;
+    border: 3px solid #f1f1f1;
+    z-index: 9;
+}
+
+.form-container {
+    max-width: 300px;
+    padding: 10px;
+    background-color: white;
+}
+
+ input[type=text],  input[type=email], textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    border: none;
+    background: #f1f1f1;
+}
+
+ .btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 16px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom:10px;
+    opacity: 0.8;
+}
+
+.cancel {
+    background-color: red;
+}
+
+ .btn:hover {
+    opacity: 1;
+}
+
+
+
+.intro{
+    display: flex;
+
+    padding:  20px;
+    
+}
+.introy{
+    display: flex;
+    background-color: rgb(209, 203, 203);
+    padding: 20px;
+}
+.intro div{
+    margin-left: 80px;
+}
+.intra{
+    width: 200px;
+}
+
+.intra img{
+   margin: 20px;
+}
+.foot{
+  display: flex;
+  margin-left: 55%;
+  background-color: #ccc;
+}
+ .foot a{
+    margin-left: 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: black;
+ }
+
+@media(max-width:600px) {
+
+  
+    .nav {
+        background-color: black;
+        display:block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        padding: 0px;
+        margin-left: 0px;
+        width: 0px;
+        height: 100%;
+        overflow-x: hidden;
+        z-index: 5;
+       transition: linear 0.5s;
+
+    }
+   
+    .nav a {
+        text-decoration: none;
+        color: #ccc;
+        margin-top: 30px;
+        font-size: xx-large;
+    }
+
+    #closenav{
+
+        color: #f1f1f1;
+        zoom: 300%;
+        cursor: pointer;
+       }
+
+       .tum{
+        zoom: 200%;
+        position: fixed;
+        left:2%;
+        top: 0.5%;
+        display:block;
+        z-index: 5;
+        cursor: pointer;
+       
+  }
+
+  
+  .intro{
+    display: block;
+    
+
+}
+.introy{
+    display: block;
+   
+}
+
+.foot{
+  display: block;
+  
+}
+
+
+}
